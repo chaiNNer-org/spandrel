@@ -1,0 +1,26 @@
+# serializer version: 1
+# name: test_HEART_4x
+  ImageModelDescriptor(
+    architecture=HEARTArch(
+      id='HEART',
+      name='HEART',
+    ),
+    input_channels=3,
+    output_channels=3,
+    purpose='SR',
+    scale=4,
+    size_requirements=SizeRequirements(minimum=0, multiple_of=32, square=False),
+    supports_bfloat16=True,
+    supports_half=True,
+    tags=list([
+      '180dim',
+      '6d',
+      '6d',
+      '6d',
+      '6d',
+      '6d',
+      '6d',
+    ]),
+    tiling=<ModelTiling.SUPPORTED: 1>,
+  )
+# ---
