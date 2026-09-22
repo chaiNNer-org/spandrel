@@ -34,6 +34,7 @@ from ..architectures import (
     MoESR,
     MoSR,
     NAFNet,
+    NERVE,
     OmniSR,
     RealCUGAN,
     RestoreFormer,
@@ -56,6 +57,7 @@ Modifying this registry will affect all `ModelLoader` instances without a custom
 
 MAIN_REGISTRY.add(
     ArchSupport.from_architecture(Compact.CompactArch()),
+    ArchSupport.from_architecture(NERVE.NERVEArch()),
     ArchSupport.from_architecture(SwiftSRGAN.SwiftSRGANArch()),
     ArchSupport.from_architecture(HAT.HATArch()),
     ArchSupport.from_architecture(GRL.GRLArch()),
