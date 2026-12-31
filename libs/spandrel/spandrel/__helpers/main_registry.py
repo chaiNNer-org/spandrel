@@ -21,6 +21,8 @@ from ..architectures import (
     SAFMN,
     SAFMNBCIE,
     SPAN,
+    AniRes,
+    AniResV2,
     AuraSR,
     Compact,
     DnCNN,
@@ -98,4 +100,6 @@ MAIN_REGISTRY.add(
     ArchSupport.from_architecture(FDAT.FDATArch()),
     ArchSupport.from_architecture(AuraSR.AuraSRArch()),
     ArchSupport.from_architecture(DIS.DISArch()),
+    ArchSupport.from_architecture(AniRes.AniResArch()),
+    ArchSupport.from_architecture(AniResV2.AniResV2Arch()),
 )
